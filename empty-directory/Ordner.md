@@ -1,1 +1,1 @@
-Dies ist ein leerer Ordner!
+This is an empty folder!
